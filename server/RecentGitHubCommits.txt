@@ -1,0 +1,10 @@
+1c6a74c24be6e22cb90092efd78d765b7132fabb Some final tweaks to ModConfig.SaveChanges that were missed
+78fa3e659f1dd9e2397da9770d3cde3244eeaba5 Add ModConfig.SaveChanges (#4212)
+b9a5c5b7d4c68457253b63b34dfb253b9d42d1ed Add Windows platform guard to #4654
+46061e0e9f7dc4f68637bab0f8988b88038d2139 Detect escape in GetInputText on non-Windows platforms (#4654)
+b3f2354b25de3814f3156f2271ceadbf0b314d79 Requested docs: clarify how ModPrefix.SetStats works.
+d1b4c1532396cdbda3483b9b155009ab6986b73d Fix #4691, 2x2 jungle plants now visible
+a1054f6b83757cd626b452fbc16794113eeb79c8 Requested docs: clarify "Shop" button
+945a6e9b0e111b7e4355fb41d573b90adba9f126 Fix LongMoss missing from TileID.Sets.IgnoredByGrowingSaplings
+f3ed51cb2f7d52ccc98227f0e8ddc0c8d16be7e5 Requested docs: player.difficulty
+bc9dc9d82189f482c1f375d1313079cdc1fedf40 Improve MessageID Documentation and other netcode methods (#4128)

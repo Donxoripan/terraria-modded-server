@@ -1,0 +1,4 @@
+Este archivo fue creado con un propósito divino, no lo borres.
+tmodloaderversion:1.4.4
+ngroktoken:"31OhXPaSSPZH0IPXVXnUyHhUh8I_47XExbqShEDQSFGxSgZBn"
+server:1
