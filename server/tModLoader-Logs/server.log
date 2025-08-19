@@ -1,231 +1,404 @@
-[03:17:07.498] [Main Thread/INFO] [tML]: Starting tModLoader server 1.4.4.9+2025.06.3.0|2025.06|stable|Stable|1c6a74c24be6e22cb90092efd78d765b7132fabb|5250582053258193170 built 08/01/2025 00:04
-[03:17:07.504] [Main Thread/INFO] [tML]: Log date: 08/18/2025
-[03:17:07.504] [Main Thread/INFO] [tML]: Running on Linux (v6.8.0.1030) X64 NetCore 8.0.0
-[03:17:07.507] [Main Thread/INFO] [tML]: CPU: 4 processors. RAM: 15.6 GB
-[03:17:07.507] [Main Thread/INFO] [tML]: FrameworkDescription: .NET 8.0.0
-[03:17:07.507] [Main Thread/INFO] [tML]: Executable: /workspaces/terraria-modded-server/server/tModLoader.dll
-[03:17:07.507] [Main Thread/INFO] [tML]: Working Directory: /workspaces/terraria-modded-server/server
-[03:17:07.508] [Main Thread/INFO] [tML]: Launch Parameters: -server -config serverconfig.txt
-[03:17:07.510] [Main Thread/INFO] [tML]: Parsed Launch Parameters: -server -config serverconfig.txt
-[03:17:07.764] [Main Thread/INFO] [tML]: No config.json found at /home/codespace/.local/share/Terraria/tModLoader/config.json
+[06:09:32.433] [Main Thread/INFO] [tML]: Starting tModLoader server 1.4.4.9+2025.06.3.0|2025.06|stable|Stable|1c6a74c24be6e22cb90092efd78d765b7132fabb|5250582053258193170 built 08/01/2025 00:04
+[06:09:32.439] [Main Thread/INFO] [tML]: Log date: 08/19/2025
+[06:09:32.440] [Main Thread/INFO] [tML]: Running on Linux (v6.8.0.1030) X64 NetCore 8.0.0
+[06:09:32.443] [Main Thread/INFO] [tML]: CPU: 4 processors. RAM: 15.6 GB
+[06:09:32.443] [Main Thread/INFO] [tML]: FrameworkDescription: .NET 8.0.0
+[06:09:32.443] [Main Thread/INFO] [tML]: Executable: /workspaces/terraria-modded-server/server/tModLoader.dll
+[06:09:32.443] [Main Thread/INFO] [tML]: Working Directory: /workspaces/terraria-modded-server/server
+[06:09:32.443] [Main Thread/INFO] [tML]: Launch Parameters: -server -config serverconfig.txt
+[06:09:32.446] [Main Thread/INFO] [tML]: Parsed Launch Parameters: -server -config serverconfig.txt
+[06:09:32.700] [Main Thread/INFO] [tML]: No config.json found at /home/codespace/.local/share/Terraria/tModLoader/config.json
 Assuming nothing to port
-[03:17:07.764] [Main Thread/INFO] [tML]: Saves Are Located At: /home/codespace/.local/share/Terraria/tModLoader
-[03:17:07.769] [Main Thread/INFO] [tML]: Finding Mods...
-[03:17:08.138] [Main Thread/INFO] [tML]: Distribution Platform: Steam. Detection method: Terraria.exe or Terraria_v1.4.4.9.exe not found nearby
-[03:17:08.219] [Main Thread/INFO] [tML]: Current 1281930 Workshop Folder Directory: steamapps/workshop
-[03:17:09.625] [Main Thread/DEBUG] [tML]: Network compatibility version is 2025.6.3
-[03:17:10.601] [Main Thread/INFO] [tML]: Finding Mods...
-[03:17:10.627] [Main Thread/DEBUG] [tML]: Selected BossChecklist 2.2.3.1 for tML 2025.4.3.0 from Local.
-[03:17:10.627] [Main Thread/DEBUG] [tML]: Selected CalamityMod 2.0.5 for tML 2025.4.3.0 from Local.
-[03:17:10.627] [Main Thread/DEBUG] [tML]: Selected CalamityModMusic 2.0.5 for tML 2025.4.3.0 from Local.
-[03:17:10.628] [Main Thread/DEBUG] [tML]: Selected OreExcavator 0.8.9 for tML 2024.6.3.1 from Local.
-[03:17:10.628] [Main Thread/DEBUG] [tML]: Selected RecipeBrowser 0.10.12 for tML 2025.5.3.0 from Local.
-[03:17:10.628] [Main Thread/DEBUG] [tML]: Selected SubworldLibrary 2.2.3.1 for tML 2024.10.3.0 from Local.
-[03:17:10.634] [Main Thread/INFO] [tML]: Finding Mods...
-[03:17:10.909] [Main Thread/INFO] [tML]: Sandboxing: BossChecklist (Boss Checklist) v2.2.3.1
-[03:17:10.928] [Main Thread/DEBUG] [tML]: Hook System.Runtime.Loader.AssemblyLoadContext::ValidateAssemblyNameWithSimpleName(Assembly, string) added by tModLoader
-[03:17:10.975] [Main Thread/INFO] [tML]: Sandboxing: CalamityModMusic (Calamity Mod Music) v2.0.5
-[03:17:10.990] [Main Thread/INFO] [tML]: Sandboxing: CalamityMod (Calamity Mod) v2.0.5
-[03:17:11.585] [Main Thread/INFO] [tML]: Sandboxing: OreExcavator (Ore Excavator (1.4.3/1.4.4 Veinminer)) v0.8.9
-[03:17:11.592] [Main Thread/INFO] [tML]: Sandboxing: RecipeBrowser (Recipe Browser) v0.10.12
-[03:17:11.607] [Main Thread/INFO] [tML]: Sandboxing: SubworldLibrary (Subworld Library) v2.2.3.1
-[03:17:11.613] [Main Thread/INFO] [tML]: Constructing Mods...
-[03:17:11.637] [Main Thread/INFO] [tML]: Adding Content: ModLoader (tModLoader) v2025.6.3.0
-[03:17:11.734] [Main Thread/INFO] [tML]: Adding Content: BossChecklist (Boss Checklist) v2.2.3.1
-[03:17:11.859] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::UpdateTime_StartDay(ref bool) added by BossChecklist
-[03:17:11.872] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::UpdateTime_StartNight(ref bool) added by BossChecklist
-[03:17:11.896] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::ApplyMusicBox(Item) added by BossChecklist
-[03:17:11.896] [Main Thread/INFO] [tML]: Adding Content: CalamityModMusic (Calamity Mod Music) v2.0.5
-[03:17:11.905] [Main Thread/INFO] [tML]: Adding Content: CalamityMod (Calamity Mod) v2.0.5
-[03:17:12.301] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::CheckMonoliths() added by CalamityMod
-[03:17:12.307] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DoDraw_DrawNPCsOverTiles() added by CalamityMod
-[03:17:12.312] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawProjectiles() added by CalamityMod
-[03:17:12.316] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawPlayers_AfterProjectiles() added by CalamityMod
-[03:17:12.372] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::KeyDoubleTap(int) added by CalamityMod
-[03:17:12.385] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::QuickMount() added by CalamityMod
-[03:17:12.440] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::dropItemCheck() added by CalamityMod
-[03:17:12.467] [Main Thread/DEBUG] [tML]: Hook Terraria.UI.ItemSlot::LeftClick(Item[], int, int) added by CalamityMod
-[03:17:12.520] [Main Thread/DEBUG] [tML]: Hook Terraria.UI.ItemSlot::Draw(SpriteBatch, Item[], int, int, Vector2, Color) added by CalamityMod
-[03:17:12.522] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::KeyDoubleTap(int) added by CalamityMod
-[03:17:12.526] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawPendingMouseText() added by CalamityMod
-[03:17:12.568] [Main Thread/DEBUG] [tML]: Hook Terraria.Item::CanFillEmptyAmmoSlot() added by CalamityMod
-[03:17:14.337] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawProjectiles() added by CalamityMod
-[03:17:14.357] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawNPCs(bool) added by CalamityMod
-[03:17:14.624] [Main Thread/DEBUG] [tML]: ILHook Terraria.Main::DoDraw(GameTime) added by CalamityMod
-[03:17:14.637] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawGore() added by CalamityMod
-[03:17:14.655] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawCursor(Vector2, bool) added by CalamityMod
-[03:17:14.658] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::SortDrawCacheWorms() added by CalamityMod
-[03:17:14.667] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawInfernoRings() added by CalamityMod
-[03:17:14.675] [Main Thread/DEBUG] [tML]: Hook Terraria.GameContent.Drawing.TileDrawing::DrawPartialLiquid(bool, Tile, ref Vector2, ref Rectangle, int, ref VertexColors) added by CalamityMod
-[03:17:14.681] [Main Thread/DEBUG] [tML]: Hook Terraria.WaterfallManager::DrawWaterfall(int, int, int, float, Vector2, Rectangle, Color, SpriteEffects) added by CalamityMod
-[03:17:14.685] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::RenderWater() added by CalamityMod
-[03:17:14.713] [Main Thread/DEBUG] [tML]: ILHook Terraria.GameContent.Liquid.LiquidRenderer::DrawNormalLiquids(SpriteBatch, Vector2, int, float, bool) added by CalamityMod
-[03:17:14.794] [Main Thread/DEBUG] [tML]: ILHook Terraria.Main::oldDrawWater(bool, int, float) added by CalamityMod
-[03:17:14.798] [Main Thread/DEBUG] [tML]: Hook Terraria.Graphics.Light.TileLightScanner::GetTileLight(int, int, out Vector3) added by CalamityMod
-[03:17:14.802] [Main Thread/DEBUG] [tML]: Hook Terraria.GameContent.Drawing.TileDrawing::PreDrawTiles(bool, bool, bool) added by CalamityMod
-[03:17:14.829] [Main Thread/DEBUG] [tML]: Hook Terraria.GameContent.Drawing.TileDrawing::Draw(bool, bool, bool, int) added by CalamityMod
-[03:17:14.837] [Main Thread/DEBUG] [tML]: Hook Terraria.GameContent.ItemDropRules.CommonCode::ModifyItemDropFromNPC(NPC, int) added by CalamityMod
-[03:17:14.871] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::UpdateItemDye(bool, bool, Item, Item) added by CalamityMod
-[03:17:15.017] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::ApplyEquipFunctional(Item, bool) added by CalamityMod
-[03:17:15.023] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::ApplyEquipVanity(Item) added by CalamityMod
-[03:17:15.113] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::UpdateArmorSets(int) added by CalamityMod
-[03:17:15.168] [Main Thread/DEBUG] [tML]: ILHook Terraria.Main::UpdateTime() added by CalamityMod
-[03:17:15.195] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::UpdateTime_SpawnTownNPCs() added by CalamityMod
-[03:17:15.199] [Main Thread/DEBUG] [tML]: Hook Terraria.NPC::ShouldEmpressBeEnraged() added by CalamityMod
-[03:17:15.206] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::CollectTaxes() added by CalamityMod
-[03:17:15.495] [Main Thread/DEBUG] [tML]: ILHook Terraria.Projectile::Damage() added by CalamityMod
-[03:17:15.503] [Main Thread/DEBUG] [tML]: Hook Terraria.NPC::ApplyTileCollision(bool, Vector2, int, int) added by CalamityMod
-[03:17:15.564] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::ApplyEquipFunctional(Item, bool) added by CalamityMod
-[03:17:15.583] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::Hurt(PlayerDeathReason, int, int, out HurtInfo, bool, bool, int, bool, float, float, float) added by CalamityMod
-[03:17:15.636] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::DashMovement() added by CalamityMod
-[03:17:15.642] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::DoCommonDashHandle(out int, out bool, DashStartAction) added by CalamityMod
-[03:17:15.648] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::GiveImmuneTimeForCollisionAttack(int) added by CalamityMod
-[03:17:15.663] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::Update_NPCCollision() added by CalamityMod
-[03:17:15.687] [Main Thread/DEBUG] [tML]: Hook Terraria.WorldGen::OpenDoor(int, int, int) added by CalamityMod
-[03:17:15.695] [Main Thread/DEBUG] [tML]: Hook Terraria.WorldGen::CloseDoor(int, int, bool) added by CalamityMod
-[03:17:15.699] [Main Thread/DEBUG] [tML]: Hook Terraria.Item::AffixName() added by CalamityMod
-[03:17:15.717] [Main Thread/DEBUG] [tML]: Hook Terraria.Projectile::NewProjectile(IEntitySource, float, float, float, float, int, int, float, int, float, float, float) added by CalamityMod
-[03:17:15.723] [Main Thread/DEBUG] [tML]: Hook Terraria.NPC::Collision_DecideFallThroughPlatforms() added by CalamityMod
-[03:17:15.890] [Main Thread/DEBUG] [tML]: ILHook Terraria.Wiring::HitWireSingle(int, int) added by CalamityMod
-[03:17:15.892] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::UpdateItemDye(bool, bool, Item, Item) added by CalamityMod
-[03:17:15.899] [Main Thread/DEBUG] [tML]: Hook Terraria.GameContent.UI.Elements.AWorldListItem::GetDifficulty(out string, out Color) added by CalamityMod
-[03:17:15.903] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::IsItemSlotUnlockedAndUsable(int) added by CalamityMod
-[03:17:15.915] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::ApplyLifeAndOrMana(Item) added by CalamityMod
-[03:17:15.938] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::GrappleMovement() added by CalamityMod
-[03:17:15.946] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::UpdatePettingAnimal() added by CalamityMod
-[03:17:16.023] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::PlayerFrame() added by CalamityMod
-[03:17:16.028] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::SlopeDownMovement() added by CalamityMod
-[03:17:16.032] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DamageVar(float, int, float) added by CalamityMod
-[03:17:16.037] [Main Thread/DEBUG] [tML]: ILHook Terraria.NPC::ScaleStats_ApplyExpertTweaks() added by CalamityMod
-[03:17:16.066] [Main Thread/DEBUG] [tML]: ILHook Terraria.Projectile::AI_099_2() added by CalamityMod
-[03:17:16.432] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateBuffs(int) added by CalamityMod
-[03:17:16.631] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateBuffs(int) added by CalamityMod
-[03:17:16.825] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateBuffs(int) added by CalamityMod
-[03:17:16.837] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::ApplyVanillaHurtEffectModifiers(ref HurtModifiers) added by CalamityMod
-[03:17:16.846] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateJumpHeight() added by CalamityMod
-[03:17:17.309] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::Update(int) added by CalamityMod
-[03:17:17.433] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::Update(int) added by CalamityMod
-[03:17:17.576] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::Update(int) added by CalamityMod
-[03:17:17.604] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::WingMovement() added by CalamityMod
-[03:17:17.660] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateLifeRegen() added by CalamityMod
-[03:17:17.681] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateLifeRegen() added by CalamityMod
-[03:17:17.837] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::Update(int) added by CalamityMod
-[03:17:17.848] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateManaRegen() added by CalamityMod
-[03:17:17.852] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateManaRegen() added by CalamityMod
-[03:17:17.863] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::GrantPrefixBenefits(Item) added by CalamityMod
-[03:17:17.896] [Main Thread/DEBUG] [tML]: ILHook Terraria.Projectile::StatusPlayer(int) added by CalamityMod
-[03:17:17.916] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::Pyramid(int, int) added by CalamityMod
-[03:17:17.962] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::GrowLivingTree(int, int, bool) added by CalamityMod
-[03:17:17.973] [Main Thread/DEBUG] [tML]: Hook Terraria.WorldGen::SmashAltar(int, int) added by CalamityMod
-[03:17:18.028] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::hardUpdateWorld(int, int) added by CalamityMod
-[03:17:18.037] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::Chlorophyte(int, int) added by CalamityMod
-[03:17:18.048] [Main Thread/DEBUG] [tML]: ILHook Terraria.GameContent.UI.States.UIWorldCreation::SetDefaultOptions() added by CalamityMod
-[03:17:18.058] [Main Thread/DEBUG] [tML]: ILHook Terraria.GameContent.UI.States.UIWorldCreation::AddWorldSizeOptions(UIElement, float, MouseEvent, string, float) added by CalamityMod
-[03:17:18.064] [Main Thread/DEBUG] [tML]: Hook Terraria.IO.WorldFile::ClearTempTiles() added by CalamityMod
-[03:17:18.129] [Main Thread/DEBUG] [tML]: Hook Terraria.WorldGen::MakeDungeon(int, int) added by CalamityMod
-[03:17:18.157] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::DungeonHalls(int, int, ushort, int, bool) added by CalamityMod
-[03:17:18.211] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::MakeDungeon(int, int) added by CalamityMod
-[03:17:18.297] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateBuffs(int) added by CalamityMod
-[03:17:18.302] [Main Thread/DEBUG] [tML]: ILHook Terraria.GameContent.Events.Sandstorm::HasSufficientWind() added by CalamityMod
-[03:17:18.330] [Main Thread/DEBUG] [tML]: ILHook Terraria.Item::TryGetPrefixStatMultipliersForItem(int, out float, out float, out float, out float, out float, out float, out int) added by CalamityMod
-[03:17:18.340] [Main Thread/DEBUG] [tML]: Hook Terraria.NPC::SlimeRainSpawns(int) added by CalamityMod
-[03:17:18.345] [Main Thread/DEBUG] [tML]: Hook Terraria.GameContent.ShimmerTransforms::IsItemTransformLocked(int) added by CalamityMod
-[03:17:18.354] [Main Thread/DEBUG] [tML]: ILHook Terraria.Projectile::CanExplodeTile(int, int) added by CalamityMod
-[03:17:18.364] [Main Thread/DEBUG] [tML]: ILHook Terraria.Main::UpdateWindyDayState() added by CalamityMod
-[03:17:18.379] [Main Thread/DEBUG] [tML]: ILHook Terraria.Main::UpdateTime_StartNight(ref bool) added by CalamityMod
-[03:17:18.388] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::AttemptFossilShattering(int, int, Tile, bool) added by CalamityMod
-[03:17:18.404] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::GetPickaxeDamage(int, int, int, int, Tile) added by CalamityMod
-[03:17:18.416] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::GetAnglerReward(NPC, int) added by CalamityMod
-[03:17:18.435] [Main Thread/DEBUG] [tML]: ILHook Terraria.NPC::NPCLoot() added by CalamityMod
-[03:17:18.446] [Main Thread/DEBUG] [tML]: Hook Terraria.NPC::PlayerInteraction(int) added by CalamityMod
-[03:17:18.450] [Main Thread/DEBUG] [tML]: Hook Terraria.DataStructures.PlayerDrawLayers::DrawHeldProj(PlayerDrawSet, Projectile) added by CalamityMod
-[03:17:18.460] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::ItemCheck_CheckFishingBobbers(bool) added by CalamityMod
-[03:17:18.483] [Main Thread/DEBUG] [tML]: ILHook Terraria.Map.MapHelper::CreateMapTile(int, int, byte) added by CalamityMod
-[03:17:18.505] [Main Thread/INFO] [tML]: Adding Content: OreExcavator (Ore Excavator (1.4.3/1.4.4 Veinminer)) v0.8.9
-[03:17:18.585] [Main Thread/INFO] [OreExcavator]: Loading [Ore Excavator (1.4.3/1.4.4 Veinminer)] - v0.8.9... (RELEASE)
-[03:17:18.598] [Main Thread/DEBUG] [tML]: Hook Terraria.WorldGen::SpawnFallingBlockProjectile(int, int, Tile, Tile, Tile, int) added by OreExcavator
-[03:17:18.599] [Main Thread/INFO] [tML]: Adding Content: RecipeBrowser (Recipe Browser) v0.10.12
-[03:17:18.636] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::AdjTiles() added by RecipeBrowser
-[03:17:18.636] [Main Thread/INFO] [tML]: Adding Content: SubworldLibrary (Subworld Library) v2.2.3.1
-[03:17:18.686] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::clearWorld() added by SubworldLibrary
-[03:17:18.725] [Main Thread/DEBUG] [tML]: ILHook Terraria.Main::DoUpdateInWorld(Stopwatch) added by SubworldLibrary
-[03:17:18.734] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::UpdateWorld() added by SubworldLibrary
-[03:17:18.872] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::Update(int) added by SubworldLibrary
-[03:17:18.890] [Main Thread/DEBUG] [tML]: ILHook Terraria.NPC::UpdateNPC_UpdateGravity() added by SubworldLibrary
-[03:17:18.989] [Main Thread/DEBUG] [tML]: ILHook Terraria.Liquid::Update() added by SubworldLibrary
-[03:17:18.998] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::SavePlayer(PlayerFileData, bool) added by SubworldLibrary
-[03:17:19.008] [Main Thread/DEBUG] [tML]: ILHook Terraria.IO.WorldFile::SaveWorld(bool, bool) added by SubworldLibrary
-[03:17:19.012] [Main Thread/DEBUG] [tML]: ILHook Terraria.Netplay::UpdateServerInMainThread() added by SubworldLibrary
-[03:17:19.020] [Main Thread/DEBUG] [tML]: ILHook Terraria.Net.Sockets.SocialSocket::Terraria.Net.Sockets.ISocket.AsyncSend(Byte[], int, int, SocketSendCallback, object) added by SubworldLibrary
-[03:17:19.030] [Main Thread/DEBUG] [tML]: ILHook Terraria.Net.Sockets.TcpSocket::Terraria.Net.Sockets.ISocket.AsyncSend(Byte[], int, int, SocketSendCallback, object) added by SubworldLibrary
-[03:17:19.047] [Main Thread/DEBUG] [tML]: ILHook Terraria.NetMessage::CheckBytes(int) added by SubworldLibrary
-[03:17:19.054] [Main Thread/ERROR] [SubworldLibrary]: FAILED:
-[03:17:19.058] [Main Thread/DEBUG] [tML]: ILHook Terraria.Netplay::UpdateConnectedClients() added by SubworldLibrary
-[03:17:26.600] [.NET TP Worker/INFO] [tML]: JITModsAsync completed in 14979ms
-[03:17:26.600] [Main Thread/INFO] [tML]: Resizing...
-[03:17:26.891] [Main Thread/INFO] [tML]: Configuring Content: ModLoader (tModLoader) v2025.6.3.0
-[03:17:26.904] [Main Thread/INFO] [tML]: Configuring Content: BossChecklist (Boss Checklist) v2.2.3.1
-[03:17:26.904] [Main Thread/INFO] [tML]: Configuring Content: CalamityModMusic (Calamity Mod Music) v2.0.5
-[03:17:26.906] [Main Thread/INFO] [tML]: Configuring Content: CalamityMod (Calamity Mod) v2.0.5
-[03:17:26.931] [Main Thread/DEBUG] [tML]: Hook Terraria.Recipe::ConsumeForCraft(Item, Item, ref int) added by CalamityMod
-[03:17:27.116] [Main Thread/INFO] [tML]: Configuring Content: OreExcavator (Ore Excavator (1.4.3/1.4.4 Veinminer)) v0.8.9
-[03:17:27.116] [Main Thread/INFO] [tML]: Configuring Content: RecipeBrowser (Recipe Browser) v0.10.12
-[03:17:27.116] [Main Thread/INFO] [tML]: Configuring Content: SubworldLibrary (Subworld Library) v2.2.3.1
-[03:17:27.295] [Main Thread/INFO] [tML]: Finalizing Content: ModLoader (tModLoader) v2025.6.3.0
-[03:17:27.295] [Main Thread/INFO] [tML]: Finalizing Content: BossChecklist (Boss Checklist) v2.2.3.1
-[03:17:27.295] [Main Thread/INFO] [tML]: Finalizing Content: CalamityModMusic (Calamity Mod Music) v2.0.5
-[03:17:27.296] [Main Thread/INFO] [tML]: Finalizing Content: CalamityMod (Calamity Mod) v2.0.5
-[03:17:27.313] [Main Thread/INFO] [tML]: Finalizing Content: OreExcavator (Ore Excavator (1.4.3/1.4.4 Veinminer)) v0.8.9
-[03:17:27.313] [Main Thread/INFO] [OreExcavator]: Auto-whitelist runner started. Looking for modded ores and gems to whitelist...
-[03:17:27.313] [Main Thread/INFO] [OreExcavator]: Running through tML Ore Tile Set...
-[03:17:27.313] [Main Thread/INFO] [OreExcavator]: Found ore from Ore Set: 'CalamityMod:AerialiteOre', adding to whitelist.
-[03:17:27.313] [Main Thread/INFO] [OreExcavator]: Found ore from Ore Set: 'CalamityMod:AerialiteOreDisenchanted', adding to whitelist.
-[03:17:27.313] [Main Thread/INFO] [OreExcavator]: Found ore from Ore Set: 'CalamityMod:AstralOre', adding to whitelist.
-[03:17:27.314] [Main Thread/INFO] [OreExcavator]: Found ore from Ore Set: 'CalamityMod:AuricOre', adding to whitelist.
-[03:17:27.314] [Main Thread/INFO] [OreExcavator]: Found ore from Ore Set: 'CalamityMod:CryonicOre', adding to whitelist.
-[03:17:27.314] [Main Thread/INFO] [OreExcavator]: Found ore from Ore Set: 'CalamityMod:ExodiumOre', adding to whitelist.
-[03:17:27.314] [Main Thread/INFO] [OreExcavator]: Found ore from Ore Set: 'CalamityMod:HallowedOre', adding to whitelist.
-[03:17:27.314] [Main Thread/INFO] [OreExcavator]: Found ore from Ore Set: 'CalamityMod:InfernalSuevite', adding to whitelist.
-[03:17:27.314] [Main Thread/INFO] [OreExcavator]: Found ore from Ore Set: 'CalamityMod:PerennialOre', adding to whitelist.
-[03:17:27.314] [Main Thread/INFO] [OreExcavator]: Found ore from Ore Set: 'CalamityMod:ScoriaOre', adding to whitelist.
-[03:17:27.314] [Main Thread/INFO] [OreExcavator]: Found ore from Ore Set: 'CalamityMod:UelibloomOre', adding to whitelist.
-[03:17:27.314] [Main Thread/INFO] [OreExcavator]: Ore Set Search completed.
-[03:17:27.314] [Main Thread/INFO] [OreExcavator]: Beginning manaual ore search...
-[03:17:27.315] [Main Thread/INFO] [OreExcavator]: Found CalamityMod - Adding 15 hard-coded tiles to whitelist!
-[03:17:27.315] [Main Thread/INFO] [OreExcavator]: Found CalamityMod Ore: 'TileID.ChaoticOre'... Adding to whitelist as 'CalamityMod:ChaoticOre'
-[03:17:27.315] [Main Thread/INFO] [OreExcavator]: Found CalamityMod Ore: 'TileID.CharredOre'... Adding to whitelist as 'CalamityMod:CharredOre'
-[03:17:27.315] [Main Thread/INFO] [OreExcavator]: Found CalamityMod Ore: 'TileID.SeaPrism'... Adding to whitelist as 'CalamityMod:SeaPrism'
-[03:17:27.315] [Main Thread/INFO] [OreExcavator]: Found CalamityMod Ore: 'TileID.SeaPrismCrystals'... Adding to whitelist as 'CalamityMod:SeaPrismCrystals'
-[03:17:27.315] [Main Thread/INFO] [OreExcavator]: Manual CalamityMod whitelisting concluded.
-[03:17:27.318] [Main Thread/INFO] [OreExcavator]: Auto-whitelist runner concluded. Finishing up...
-[03:17:27.318] [Main Thread/INFO] [tML]: Finalizing Content: RecipeBrowser (Recipe Browser) v0.10.12
-[03:17:27.318] [Main Thread/INFO] [tML]: Finalizing Content: SubworldLibrary (Subworld Library) v2.2.3.1
-[03:17:27.328] [Main Thread/INFO] [tML]: Mods using the most RAM: CalamityMod 221.4 MB, SubworldLibrary 4.4 MB, CalamityModMusic 3.3 MB
-[03:17:27.344] [Main Thread/INFO] [tML]: RAM physical: tModLoader usage: 757.1 MB, All processes usage: 2.4 GB, Available: 13.2 GB, Total Installed: 15.6 GB
-[03:17:27.344] [Main Thread/INFO] [tML]: RAM virtual: tModLoader usage: 910.1 MB, All processes usage: 3.0 GB
-[03:17:27.432] [Main Thread/DEBUG] [tML]: GlobalItem registration stats. Count: 7, Slots per Entity: 2
-	Instanced: 2, Conditional with slot: 0, Conditional by type: 0, Applies to single type: 0
-	List Permutations: 1, Est Memory Consumption: 16 bytes
-[03:17:27.521] [Main Thread/DEBUG] [tML]: GlobalNPC registration stats. Count: 8, Slots per Entity: 4
+[06:09:32.700] [Main Thread/INFO] [tML]: Saves Are Located At: /home/codespace/.local/share/Terraria/tModLoader
+[06:09:32.707] [Main Thread/INFO] [tML]: Finding Mods...
+[06:09:33.088] [Main Thread/INFO] [tML]: Distribution Platform: Steam. Detection method: Terraria.exe or Terraria_v1.4.4.9.exe not found nearby
+[06:09:33.154] [Main Thread/INFO] [tML]: Current 1281930 Workshop Folder Directory: steamapps/workshop
+[06:09:34.565] [Main Thread/DEBUG] [tML]: Network compatibility version is 2025.6.3
+[06:09:35.578] [Main Thread/INFO] [tML]: Finding Mods...
+[06:09:35.606] [Main Thread/DEBUG] [tML]: Selected BossChecklist 2.2.3.1 for tML 2025.4.3.0 from Local.
+[06:09:35.607] [Main Thread/DEBUG] [tML]: Selected CalamityMod 2.0.5 for tML 2025.4.3.0 from Local.
+[06:09:35.607] [Main Thread/DEBUG] [tML]: Selected CalamityModMusic 2.0.5 for tML 2025.4.3.0 from Local.
+[06:09:35.607] [Main Thread/DEBUG] [tML]: Selected MagicStorage 0.7.0.9 for tML 2025.6.3.0 from Local.
+[06:09:35.607] [Main Thread/DEBUG] [tML]: Selected OreExcavator 0.8.9 for tML 2024.6.3.1 from Local.
+[06:09:35.607] [Main Thread/DEBUG] [tML]: Selected RecipeBrowser 0.10.12 for tML 2025.5.3.0 from Local.
+[06:09:35.607] [Main Thread/DEBUG] [tML]: Selected SerousCommonLib 1.0.6.2 for tML 2025.6.3.0 from Local.
+[06:09:35.607] [Main Thread/DEBUG] [tML]: Selected SubworldLibrary 2.2.3.1 for tML 2024.10.3.0 from Local.
+[06:09:35.614] [Main Thread/INFO] [tML]: Finding Mods...
+[06:09:35.879] [Main Thread/INFO] [tML]: Sandboxing: BossChecklist (Boss Checklist) v2.2.3.1
+[06:09:35.905] [Main Thread/DEBUG] [tML]: Hook System.Runtime.Loader.AssemblyLoadContext::ValidateAssemblyNameWithSimpleName(Assembly, string) added by tModLoader
+[06:09:35.960] [Main Thread/INFO] [tML]: Sandboxing: CalamityModMusic (Calamity Mod Music) v2.0.5
+[06:09:35.977] [Main Thread/INFO] [tML]: Sandboxing: CalamityMod (Calamity Mod) v2.0.5
+[06:09:36.559] [Main Thread/INFO] [tML]: Sandboxing: SerousCommonLib (absoluteAquarian Utilities (SerousCommonLib)) v1.0.6.2
+[06:09:36.573] [Main Thread/INFO] [tML]: Sandboxing: MagicStorage (Magic Storage) v0.7.0.9
+[06:09:36.640] [Main Thread/INFO] [tML]: Sandboxing: OreExcavator (Ore Excavator (1.4.3/1.4.4 Veinminer)) v0.8.9
+[06:09:36.648] [Main Thread/INFO] [tML]: Sandboxing: RecipeBrowser (Recipe Browser) v0.10.12
+[06:09:36.664] [Main Thread/INFO] [tML]: Sandboxing: SubworldLibrary (Subworld Library) v2.2.3.1
+[06:09:36.670] [Main Thread/INFO] [tML]: Constructing Mods...
+[06:09:36.700] [Main Thread/INFO] [tML]: Adding Content: ModLoader (tModLoader) v2025.6.3.0
+[06:09:36.814] [Main Thread/INFO] [tML]: Adding Content: BossChecklist (Boss Checklist) v2.2.3.1
+[06:09:36.942] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::UpdateTime_StartDay(ref bool) added by BossChecklist
+[06:09:36.959] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::UpdateTime_StartNight(ref bool) added by BossChecklist
+[06:09:36.968] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::ApplyMusicBox(Item) added by BossChecklist
+[06:09:36.969] [Main Thread/INFO] [tML]: Adding Content: CalamityModMusic (Calamity Mod Music) v2.0.5
+[06:09:36.987] [Main Thread/INFO] [tML]: Adding Content: CalamityMod (Calamity Mod) v2.0.5
+[06:09:37.370] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::CheckMonoliths() added by CalamityMod
+[06:09:37.375] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DoDraw_DrawNPCsOverTiles() added by CalamityMod
+[06:09:37.379] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawProjectiles() added by CalamityMod
+[06:09:37.383] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawPlayers_AfterProjectiles() added by CalamityMod
+[06:09:37.443] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::KeyDoubleTap(int) added by CalamityMod
+[06:09:37.480] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::QuickMount() added by CalamityMod
+[06:09:37.526] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::dropItemCheck() added by CalamityMod
+[06:09:37.545] [Main Thread/DEBUG] [tML]: Hook Terraria.UI.ItemSlot::LeftClick(Item[], int, int) added by CalamityMod
+[06:09:37.599] [Main Thread/DEBUG] [tML]: Hook Terraria.UI.ItemSlot::Draw(SpriteBatch, Item[], int, int, Vector2, Color) added by CalamityMod
+[06:09:37.602] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::KeyDoubleTap(int) added by CalamityMod
+[06:09:37.605] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawPendingMouseText() added by CalamityMod
+[06:09:37.648] [Main Thread/DEBUG] [tML]: Hook Terraria.Item::CanFillEmptyAmmoSlot() added by CalamityMod
+[06:09:39.502] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawProjectiles() added by CalamityMod
+[06:09:39.524] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawNPCs(bool) added by CalamityMod
+[06:09:39.760] [Main Thread/DEBUG] [tML]: ILHook Terraria.Main::DoDraw(GameTime) added by CalamityMod
+[06:09:39.777] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawGore() added by CalamityMod
+[06:09:39.799] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawCursor(Vector2, bool) added by CalamityMod
+[06:09:39.804] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::SortDrawCacheWorms() added by CalamityMod
+[06:09:39.813] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawInfernoRings() added by CalamityMod
+[06:09:39.821] [Main Thread/DEBUG] [tML]: Hook Terraria.GameContent.Drawing.TileDrawing::DrawPartialLiquid(bool, Tile, ref Vector2, ref Rectangle, int, ref VertexColors) added by CalamityMod
+[06:09:39.830] [Main Thread/DEBUG] [tML]: Hook Terraria.WaterfallManager::DrawWaterfall(int, int, int, float, Vector2, Rectangle, Color, SpriteEffects) added by CalamityMod
+[06:09:39.832] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::RenderWater() added by CalamityMod
+[06:09:39.852] [Main Thread/DEBUG] [tML]: ILHook Terraria.GameContent.Liquid.LiquidRenderer::DrawNormalLiquids(SpriteBatch, Vector2, int, float, bool) added by CalamityMod
+[06:09:39.911] [Main Thread/DEBUG] [tML]: ILHook Terraria.Main::oldDrawWater(bool, int, float) added by CalamityMod
+[06:09:39.918] [Main Thread/DEBUG] [tML]: Hook Terraria.Graphics.Light.TileLightScanner::GetTileLight(int, int, out Vector3) added by CalamityMod
+[06:09:39.922] [Main Thread/DEBUG] [tML]: Hook Terraria.GameContent.Drawing.TileDrawing::PreDrawTiles(bool, bool, bool) added by CalamityMod
+[06:09:39.945] [Main Thread/DEBUG] [tML]: Hook Terraria.GameContent.Drawing.TileDrawing::Draw(bool, bool, bool, int) added by CalamityMod
+[06:09:39.952] [Main Thread/DEBUG] [tML]: Hook Terraria.GameContent.ItemDropRules.CommonCode::ModifyItemDropFromNPC(NPC, int) added by CalamityMod
+[06:09:39.982] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::UpdateItemDye(bool, bool, Item, Item) added by CalamityMod
+[06:09:40.144] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::ApplyEquipFunctional(Item, bool) added by CalamityMod
+[06:09:40.151] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::ApplyEquipVanity(Item) added by CalamityMod
+[06:09:40.225] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::UpdateArmorSets(int) added by CalamityMod
+[06:09:40.280] [Main Thread/DEBUG] [tML]: ILHook Terraria.Main::UpdateTime() added by CalamityMod
+[06:09:40.313] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::UpdateTime_SpawnTownNPCs() added by CalamityMod
+[06:09:40.318] [Main Thread/DEBUG] [tML]: Hook Terraria.NPC::ShouldEmpressBeEnraged() added by CalamityMod
+[06:09:40.323] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::CollectTaxes() added by CalamityMod
+[06:09:40.529] [Main Thread/DEBUG] [tML]: ILHook Terraria.Projectile::Damage() added by CalamityMod
+[06:09:40.536] [Main Thread/DEBUG] [tML]: Hook Terraria.NPC::ApplyTileCollision(bool, Vector2, int, int) added by CalamityMod
+[06:09:40.579] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::ApplyEquipFunctional(Item, bool) added by CalamityMod
+[06:09:40.603] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::Hurt(PlayerDeathReason, int, int, out HurtInfo, bool, bool, int, bool, float, float, float) added by CalamityMod
+[06:09:40.662] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::DashMovement() added by CalamityMod
+[06:09:40.668] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::DoCommonDashHandle(out int, out bool, DashStartAction) added by CalamityMod
+[06:09:40.674] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::GiveImmuneTimeForCollisionAttack(int) added by CalamityMod
+[06:09:40.687] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::Update_NPCCollision() added by CalamityMod
+[06:09:40.721] [Main Thread/DEBUG] [tML]: Hook Terraria.WorldGen::OpenDoor(int, int, int) added by CalamityMod
+[06:09:40.729] [Main Thread/DEBUG] [tML]: Hook Terraria.WorldGen::CloseDoor(int, int, bool) added by CalamityMod
+[06:09:40.735] [Main Thread/DEBUG] [tML]: Hook Terraria.Item::AffixName() added by CalamityMod
+[06:09:40.748] [Main Thread/DEBUG] [tML]: Hook Terraria.Projectile::NewProjectile(IEntitySource, float, float, float, float, int, int, float, int, float, float, float) added by CalamityMod
+[06:09:40.755] [Main Thread/DEBUG] [tML]: Hook Terraria.NPC::Collision_DecideFallThroughPlatforms() added by CalamityMod
+[06:09:40.861] [Main Thread/DEBUG] [tML]: ILHook Terraria.Wiring::HitWireSingle(int, int) added by CalamityMod
+[06:09:40.863] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::UpdateItemDye(bool, bool, Item, Item) added by CalamityMod
+[06:09:40.868] [Main Thread/DEBUG] [tML]: Hook Terraria.GameContent.UI.Elements.AWorldListItem::GetDifficulty(out string, out Color) added by CalamityMod
+[06:09:40.871] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::IsItemSlotUnlockedAndUsable(int) added by CalamityMod
+[06:09:40.886] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::ApplyLifeAndOrMana(Item) added by CalamityMod
+[06:09:40.910] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::GrappleMovement() added by CalamityMod
+[06:09:40.917] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::UpdatePettingAnimal() added by CalamityMod
+[06:09:41.011] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::PlayerFrame() added by CalamityMod
+[06:09:41.016] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::SlopeDownMovement() added by CalamityMod
+[06:09:41.020] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DamageVar(float, int, float) added by CalamityMod
+[06:09:41.025] [Main Thread/DEBUG] [tML]: ILHook Terraria.NPC::ScaleStats_ApplyExpertTweaks() added by CalamityMod
+[06:09:41.050] [Main Thread/DEBUG] [tML]: ILHook Terraria.Projectile::AI_099_2() added by CalamityMod
+[06:09:41.273] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateBuffs(int) added by CalamityMod
+[06:09:41.371] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateBuffs(int) added by CalamityMod
+[06:09:41.475] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateBuffs(int) added by CalamityMod
+[06:09:41.483] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::ApplyVanillaHurtEffectModifiers(ref HurtModifiers) added by CalamityMod
+[06:09:41.494] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateJumpHeight() added by CalamityMod
+[06:09:41.865] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::Update(int) added by CalamityMod
+[06:09:42.017] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::Update(int) added by CalamityMod
+[06:09:42.218] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::Update(int) added by CalamityMod
+[06:09:42.236] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::WingMovement() added by CalamityMod
+[06:09:42.272] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateLifeRegen() added by CalamityMod
+[06:09:42.290] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateLifeRegen() added by CalamityMod
+[06:09:42.443] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::Update(int) added by CalamityMod
+[06:09:42.453] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateManaRegen() added by CalamityMod
+[06:09:42.458] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateManaRegen() added by CalamityMod
+[06:09:42.466] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::GrantPrefixBenefits(Item) added by CalamityMod
+[06:09:42.495] [Main Thread/DEBUG] [tML]: ILHook Terraria.Projectile::StatusPlayer(int) added by CalamityMod
+[06:09:42.517] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::Pyramid(int, int) added by CalamityMod
+[06:09:42.575] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::GrowLivingTree(int, int, bool) added by CalamityMod
+[06:09:42.590] [Main Thread/DEBUG] [tML]: Hook Terraria.WorldGen::SmashAltar(int, int) added by CalamityMod
+[06:09:42.664] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::hardUpdateWorld(int, int) added by CalamityMod
+[06:09:42.669] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::Chlorophyte(int, int) added by CalamityMod
+[06:09:42.688] [Main Thread/DEBUG] [tML]: ILHook Terraria.GameContent.UI.States.UIWorldCreation::SetDefaultOptions() added by CalamityMod
+[06:09:42.698] [Main Thread/DEBUG] [tML]: ILHook Terraria.GameContent.UI.States.UIWorldCreation::AddWorldSizeOptions(UIElement, float, MouseEvent, string, float) added by CalamityMod
+[06:09:42.703] [Main Thread/DEBUG] [tML]: Hook Terraria.IO.WorldFile::ClearTempTiles() added by CalamityMod
+[06:09:42.786] [Main Thread/DEBUG] [tML]: Hook Terraria.WorldGen::MakeDungeon(int, int) added by CalamityMod
+[06:09:42.821] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::DungeonHalls(int, int, ushort, int, bool) added by CalamityMod
+[06:09:42.874] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::MakeDungeon(int, int) added by CalamityMod
+[06:09:42.992] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::UpdateBuffs(int) added by CalamityMod
+[06:09:42.999] [Main Thread/DEBUG] [tML]: ILHook Terraria.GameContent.Events.Sandstorm::HasSufficientWind() added by CalamityMod
+[06:09:43.021] [Main Thread/DEBUG] [tML]: ILHook Terraria.Item::TryGetPrefixStatMultipliersForItem(int, out float, out float, out float, out float, out float, out float, out int) added by CalamityMod
+[06:09:43.032] [Main Thread/DEBUG] [tML]: Hook Terraria.NPC::SlimeRainSpawns(int) added by CalamityMod
+[06:09:43.037] [Main Thread/DEBUG] [tML]: Hook Terraria.GameContent.ShimmerTransforms::IsItemTransformLocked(int) added by CalamityMod
+[06:09:43.049] [Main Thread/DEBUG] [tML]: ILHook Terraria.Projectile::CanExplodeTile(int, int) added by CalamityMod
+[06:09:43.062] [Main Thread/DEBUG] [tML]: ILHook Terraria.Main::UpdateWindyDayState() added by CalamityMod
+[06:09:43.078] [Main Thread/DEBUG] [tML]: ILHook Terraria.Main::UpdateTime_StartNight(ref bool) added by CalamityMod
+[06:09:43.085] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::AttemptFossilShattering(int, int, Tile, bool) added by CalamityMod
+[06:09:43.097] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::GetPickaxeDamage(int, int, int, int, Tile) added by CalamityMod
+[06:09:43.107] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::GetAnglerReward(NPC, int) added by CalamityMod
+[06:09:43.118] [Main Thread/DEBUG] [tML]: ILHook Terraria.NPC::NPCLoot() added by CalamityMod
+[06:09:43.126] [Main Thread/DEBUG] [tML]: Hook Terraria.NPC::PlayerInteraction(int) added by CalamityMod
+[06:09:43.131] [Main Thread/DEBUG] [tML]: Hook Terraria.DataStructures.PlayerDrawLayers::DrawHeldProj(PlayerDrawSet, Projectile) added by CalamityMod
+[06:09:43.146] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::ItemCheck_CheckFishingBobbers(bool) added by CalamityMod
+[06:09:43.166] [Main Thread/DEBUG] [tML]: ILHook Terraria.Map.MapHelper::CreateMapTile(int, int, byte) added by CalamityMod
+[06:09:43.175] [Main Thread/INFO] [tML]: Adding Content: SerousCommonLib (absoluteAquarian Utilities (SerousCommonLib)) v1.0.6.2
+[06:09:43.197] [Main Thread/DEBUG] [tML]: ILHook Terraria.UI.UIElement::Recalculate() added by SerousCommonLib
+[06:09:43.205] [Main Thread/DEBUG] [tML]: Hook Terraria.ModLoader.TileLoader::NearbyEffects(int, int, int, bool) added by SerousCommonLib
+[06:09:43.211] [Main Thread/INFO] [tML]: Adding Content: MagicStorage (Magic Storage) v0.7.0.9
+[06:09:43.297] [Main Thread/DEBUG] [tML]: Hook Terraria.Recipe::FindRecipes(bool) added by MagicStorage
+[06:09:43.301] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::QuickSpawnItem(IEntitySource, int, int) added by MagicStorage
+[06:09:43.309] [Main Thread/DEBUG] [tML]: Hook Terraria.Main::DrawInterface_36_Cursor() added by MagicStorage
+[06:09:43.316] [Main Thread/DEBUG] [tML]: ILHook Terraria.GameContent.Achievements.AchievementsHelper::NotifyItemCraft(Recipe) added by MagicStorage
+[06:09:43.327] [Main Thread/DEBUG] [tML]: Hook Terraria.UI.ItemSlot::MouseHover(Item[], int, int) added by MagicStorage
+[06:09:43.328] [Main Thread/DEBUG] [tML]: Hook Terraria.UI.ItemSlot::LeftClick(Item[], int, int) added by MagicStorage
+[06:09:43.335] [Main Thread/DEBUG] [tML]: Hook Terraria.UI.ItemSlot::RightClick(Item[], int, int) added by MagicStorage
+[06:09:43.354] [Main Thread/DEBUG] [tML]: Hook Terraria.UI.ItemSlot::OverrideHover(Item[], int, int) added by MagicStorage
+[06:09:43.362] [Main Thread/DEBUG] [tML]: Hook Terraria.UI.ItemSlot::OverrideLeftClick(Item[], int, int) added by MagicStorage
+[06:09:43.375] [Main Thread/DEBUG] [tML]: ILHook Terraria.UI.ItemSlot::OverrideHover(Item[], int, int) added by MagicStorage
+[06:09:43.388] [Main Thread/DEBUG] [tML]: ILHook Terraria.GameContent.Drawing.ParticleOrchestrator::Spawn_ItemTransfer(ParticleOrchestraSettings) added by MagicStorage
+[06:09:43.437] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::ItemCheck_ApplyHoldStyle_Inner(float, Item, Rectangle) added by MagicStorage
+[06:09:43.441] [Main Thread/DEBUG] [tML]: Hook Terraria.ModLoader.TileLoader::NearbyEffects(int, int, int, bool) added by MagicStorage
+[06:09:43.460] [Main Thread/DEBUG] [tML]: ILHook Terraria.Main::DoUpdate_HandleChat() added by MagicStorage
+[06:09:43.483] [Main Thread/DEBUG] [tML]: ILHook Terraria.GameContent.Bestiary.BestiaryDatabase::ExtractDropsForNPC(ItemDropDatabase, int) added by MagicStorage
+[06:09:43.487] [Main Thread/DEBUG] [tML]: ILHook Terraria.GameContent.Bestiary.ItemDropBestiaryInfoElement::ProvideUIElement(BestiaryUICollectionInfo) added by MagicStorage
+[06:09:43.526] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::QuickStackAllChests() added by MagicStorage
+[06:09:43.535] [Main Thread/DEBUG] [tML]: ILHook Terraria.Chest::ServerPlaceItem(int, int) added by MagicStorage
+[06:09:43.545] [Main Thread/DEBUG] [tML]: ILHook Terraria.ModLoader.RecipeLoader::AddRecipes() added by MagicStorage
+[06:09:43.549] [Main Thread/DEBUG] [tML]: ILHook Terraria.ModLoader.RecipeLoader::PostAddRecipes() added by MagicStorage
+[06:09:43.552] [Main Thread/DEBUG] [tML]: ILHook Terraria.ModLoader.RecipeLoader::PostSetupRecipes() added by MagicStorage
+[06:09:43.560] [Main Thread/DEBUG] [tML]: ILHook Terraria.Item::FindDecraftAmount() added by MagicStorage
+[06:09:43.575] [Main Thread/DEBUG] [tML]: ILHook Terraria.Collision::SolidCollision(Vector2, int, int, bool) added by MagicStorage
+[06:09:43.582] [Main Thread/DEBUG] [tML]: ILHook Terraria.Collision::HitTiles(Vector2, Vector2, int, int) added by MagicStorage
+[06:09:43.588] [Main Thread/DEBUG] [tML]: ILHook Terraria.Collision::SolidTiles(int, int, int, int, bool) added by MagicStorage
+[06:09:43.618] [Main Thread/DEBUG] [tML]: ILHook Terraria.Collision::StepUp(ref Vector2, ref Vector2, int, int, ref float, ref float, int, bool, int) added by MagicStorage
+[06:09:43.622] [Main Thread/DEBUG] [tML]: ILHook Terraria.Collision::GetTileRotation(Vector2) added by MagicStorage
+[06:09:43.641] [Main Thread/DEBUG] [tML]: ILHook Terraria.Collision::TileCollision(Vector2, Vector2, int, int, bool, bool, int) added by MagicStorage
+[06:09:43.653] [Main Thread/DEBUG] [tML]: ILHook Terraria.Collision::AdvancedTileCollision(Boolean[], Vector2, Vector2, int, int, bool, bool, int) added by MagicStorage
+[06:09:43.666] [Main Thread/DEBUG] [tML]: ILHook Terraria.Collision::SlopeCollision(Vector2, Vector2, int, int, float, bool) added by MagicStorage
+[06:09:43.682] [Main Thread/DEBUG] [tML]: ILHook Terraria.Collision::noSlopeCollision(Vector2, Vector2, int, int, bool, bool) added by MagicStorage
+[06:09:43.717] [Main Thread/DEBUG] [MagicStorage]: EnvironmentModule "MagicStorage/JourneyInfiniteItems" added by mod "MagicStorage"
+[06:09:43.718] [Main Thread/DEBUG] [MagicStorage]: EnvironmentModule "MagicStorage/UseInventoryModule" added by mod "MagicStorage"
+[06:09:43.718] [Main Thread/DEBUG] [MagicStorage]: EnvironmentModule "MagicStorage/UseInventoryNoFavoritesModule" added by mod "MagicStorage"
+[06:09:43.766] [Main Thread/INFO] [tML]: Adding Content: OreExcavator (Ore Excavator (1.4.3/1.4.4 Veinminer)) v0.8.9
+[06:09:43.849] [Main Thread/INFO] [OreExcavator]: Loading [Ore Excavator (1.4.3/1.4.4 Veinminer)] - v0.8.9... (RELEASE)
+[06:09:43.861] [Main Thread/DEBUG] [tML]: Hook Terraria.WorldGen::SpawnFallingBlockProjectile(int, int, Tile, Tile, Tile, int) added by OreExcavator
+[06:09:43.861] [Main Thread/INFO] [tML]: Adding Content: RecipeBrowser (Recipe Browser) v0.10.12
+[06:09:43.916] [Main Thread/DEBUG] [tML]: Hook Terraria.Player::AdjTiles() added by RecipeBrowser
+[06:09:43.917] [Main Thread/INFO] [tML]: Adding Content: SubworldLibrary (Subworld Library) v2.2.3.1
+[06:09:43.969] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::clearWorld() added by SubworldLibrary
+[06:09:44.014] [Main Thread/DEBUG] [tML]: ILHook Terraria.Main::DoUpdateInWorld(Stopwatch) added by SubworldLibrary
+[06:09:44.024] [Main Thread/DEBUG] [tML]: ILHook Terraria.WorldGen::UpdateWorld() added by SubworldLibrary
+[06:09:44.169] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::Update(int) added by SubworldLibrary
+[06:09:44.189] [Main Thread/DEBUG] [tML]: ILHook Terraria.NPC::UpdateNPC_UpdateGravity() added by SubworldLibrary
+[06:09:44.290] [Main Thread/DEBUG] [tML]: ILHook Terraria.Liquid::Update() added by SubworldLibrary
+[06:09:44.316] [Main Thread/DEBUG] [tML]: ILHook Terraria.Player::SavePlayer(PlayerFileData, bool) added by SubworldLibrary
+[06:09:44.322] [Main Thread/DEBUG] [tML]: ILHook Terraria.IO.WorldFile::SaveWorld(bool, bool) added by SubworldLibrary
+[06:09:44.328] [Main Thread/DEBUG] [tML]: ILHook Terraria.Netplay::UpdateServerInMainThread() added by SubworldLibrary
+[06:09:44.339] [Main Thread/DEBUG] [tML]: ILHook Terraria.Net.Sockets.SocialSocket::Terraria.Net.Sockets.ISocket.AsyncSend(Byte[], int, int, SocketSendCallback, object) added by SubworldLibrary
+[06:09:44.349] [Main Thread/DEBUG] [tML]: ILHook Terraria.Net.Sockets.TcpSocket::Terraria.Net.Sockets.ISocket.AsyncSend(Byte[], int, int, SocketSendCallback, object) added by SubworldLibrary
+[06:09:44.367] [Main Thread/DEBUG] [tML]: ILHook Terraria.NetMessage::CheckBytes(int) added by SubworldLibrary
+[06:09:44.372] [Main Thread/ERROR] [SubworldLibrary]: FAILED:
+[06:09:44.378] [Main Thread/DEBUG] [tML]: ILHook Terraria.Netplay::UpdateConnectedClients() added by SubworldLibrary
+[06:09:52.297] [.NET TP Worker/INFO] [tML]: JITModsAsync completed in 15618ms
+[06:09:52.298] [Main Thread/INFO] [tML]: Resizing...
+[06:09:52.648] [Main Thread/INFO] [tML]: Configuring Content: ModLoader (tModLoader) v2025.6.3.0
+[06:09:52.662] [Main Thread/INFO] [tML]: Configuring Content: BossChecklist (Boss Checklist) v2.2.3.1
+[06:09:52.662] [Main Thread/INFO] [tML]: Configuring Content: CalamityModMusic (Calamity Mod Music) v2.0.5
+[06:09:52.665] [Main Thread/INFO] [tML]: Configuring Content: CalamityMod (Calamity Mod) v2.0.5
+[06:09:52.691] [Main Thread/DEBUG] [tML]: Hook Terraria.Recipe::ConsumeForCraft(Item, Item, ref int) added by CalamityMod
+[06:09:52.906] [Main Thread/INFO] [tML]: Configuring Content: SerousCommonLib (absoluteAquarian Utilities (SerousCommonLib)) v1.0.6.2
+[06:09:52.906] [Main Thread/INFO] [tML]: Configuring Content: MagicStorage (Magic Storage) v0.7.0.9
+[06:09:52.914] [Main Thread/INFO] [tML]: Configuring Content: OreExcavator (Ore Excavator (1.4.3/1.4.4 Veinminer)) v0.8.9
+[06:09:52.914] [Main Thread/INFO] [tML]: Configuring Content: RecipeBrowser (Recipe Browser) v0.10.12
+[06:09:52.914] [Main Thread/INFO] [tML]: Configuring Content: SubworldLibrary (Subworld Library) v2.2.3.1
+[06:09:53.136] [Main Thread/INFO] [tML]: Finalizing Content: ModLoader (tModLoader) v2025.6.3.0
+[06:09:53.137] [Main Thread/INFO] [tML]: Finalizing Content: BossChecklist (Boss Checklist) v2.2.3.1
+[06:09:53.137] [Main Thread/INFO] [tML]: Finalizing Content: CalamityModMusic (Calamity Mod Music) v2.0.5
+[06:09:53.137] [Main Thread/INFO] [tML]: Finalizing Content: CalamityMod (Calamity Mod) v2.0.5
+[06:09:53.175] [Main Thread/INFO] [tML]: Finalizing Content: SerousCommonLib (absoluteAquarian Utilities (SerousCommonLib)) v1.0.6.2
+[06:09:53.175] [Main Thread/INFO] [tML]: Finalizing Content: MagicStorage (Magic Storage) v0.7.0.9
+[06:09:53.208] [Main Thread/INFO] [tML]: Finalizing Content: OreExcavator (Ore Excavator (1.4.3/1.4.4 Veinminer)) v0.8.9
+[06:09:53.208] [Main Thread/INFO] [OreExcavator]: Auto-whitelist runner started. Looking for modded ores and gems to whitelist...
+[06:09:53.208] [Main Thread/INFO] [OreExcavator]: Running through tML Ore Tile Set...
+[06:09:53.208] [Main Thread/INFO] [OreExcavator]: Ore Set Search completed.
+[06:09:53.208] [Main Thread/INFO] [OreExcavator]: Beginning manaual ore search...
+[06:09:53.209] [Main Thread/INFO] [OreExcavator]: Found CalamityMod - But we're already up-to-date with them! v(2.0.5) 
+[06:09:53.210] [Main Thread/INFO] [OreExcavator]: Auto-whitelist runner concluded. Finishing up...
+[06:09:53.210] [Main Thread/INFO] [tML]: Finalizing Content: RecipeBrowser (Recipe Browser) v0.10.12
+[06:09:53.211] [Main Thread/INFO] [tML]: Finalizing Content: SubworldLibrary (Subworld Library) v2.2.3.1
+[06:09:53.220] [Main Thread/INFO] [tML]: Mods using the most RAM: CalamityMod 223.7 MB, BossChecklist 15.1 MB, MagicStorage 8.6 MB
+[06:09:53.237] [Main Thread/INFO] [tML]: RAM physical: tModLoader usage: 757.0 MB, All processes usage: 3.1 GB, Available: 12.5 GB, Total Installed: 15.6 GB
+[06:09:53.237] [Main Thread/INFO] [tML]: RAM virtual: tModLoader usage: 893.0 MB, All processes usage: 3.8 GB
+[06:09:53.352] [Main Thread/DEBUG] [tML]: GlobalItem registration stats. Count: 11, Slots per Entity: 2
+	Instanced: 2, Conditional with slot: 0, Conditional by type: 1, Applies to single type: 1
+	List Permutations: 3, Est Memory Consumption: 136 bytes
+[06:09:53.454] [Main Thread/DEBUG] [tML]: GlobalNPC registration stats. Count: 11, Slots per Entity: 4
 	Instanced: 4, Conditional with slot: 0, Conditional by type: 0, Applies to single type: 0
 	List Permutations: 1, Est Memory Consumption: 16 bytes
-[03:17:27.551] [Main Thread/DEBUG] [tML]: GlobalProjectile registration stats. Count: 4, Slots per Entity: 2
+[06:09:53.489] [Main Thread/DEBUG] [tML]: GlobalProjectile registration stats. Count: 4, Slots per Entity: 2
 	Instanced: 2, Conditional with slot: 0, Conditional by type: 0, Applies to single type: 0
 	List Permutations: 1, Est Memory Consumption: 16 bytes
-[03:17:27.750] [Main Thread/INFO] [tML]: Adding Recipes...
-[03:17:27.818] [Main Thread/INFO] [BossChecklist]: The Boss Log Mod Call has been last updated on BossChecklist (v2.0.0). Check out the GitHub Wiki guide to stay updated on the latest changes! Updated Mod.Call documentation for BossChecklist can be found here: https://github.com/JavidPack/BossChecklist/wiki/[1.4.4]-Boss-Log-Entry-Mod-Call
-[03:17:27.818] [Main Thread/INFO] [BossChecklist]: Progression values for vanilla entries have been last updated on BossChecklist (v1.4.0)
-[03:17:27.818] [Main Thread/INFO] [BossChecklist]: NoLogging
-[03:17:28.031] [Main Thread/INFO] [tML]: Mod Load Completed in 17403ms
-[03:17:28.034] [.NET TP Worker/INFO] [Terraria]: Loading World: Colorimetro, IsCloud=False, Width: 8400, Height: 2400, Evil: 0, GameMode: 2
-[03:17:28.049] [.NET TP Worker/INFO] [StatusText]: Loading world data
-[03:17:29.826] [.NET TP Worker/INFO] [StatusText]: Settling liquids
-[03:17:30.492] [Main Thread/INFO] [Terraria]: Running engine preload...
-[03:17:30.493] [Main Thread/INFO] [Terraria]: Listening on port 7777
-[03:17:30.494] [Main Thread/INFO] [StatusText]: Starting server...
-[03:17:30.530] [Main Thread/INFO] [StatusText]: Server started
-[03:17:30.552] [.NET TP Worker/DEBUG] [tML]: SSDP search line separator: CRLF
-[03:17:48.250] [Main Thread/INFO] [StatusText]: Saving world data
-[03:17:48.518] [Main Thread/INFO] [StatusText]: Validating world save
-[03:17:48.601] [Main Thread/INFO] [StatusText]: Backing up world file
-[03:17:48.654] [Main Thread/INFO] [StatusText]: Saving modded world data
+[06:09:53.710] [Main Thread/INFO] [tML]: Adding Recipes...
+[06:09:53.797] [Main Thread/INFO] [BossChecklist]: The Boss Log Mod Call has been last updated on BossChecklist (v2.0.0). Check out the GitHub Wiki guide to stay updated on the latest changes! Updated Mod.Call documentation for BossChecklist can be found here: https://github.com/JavidPack/BossChecklist/wiki/[1.4.4]-Boss-Log-Entry-Mod-Call
+[06:09:53.797] [Main Thread/INFO] [BossChecklist]: Progression values for vanilla entries have been last updated on BossChecklist (v1.4.0)
+[06:09:53.797] [Main Thread/INFO] [BossChecklist]: NoLogging
+[06:09:54.435] [Main Thread/INFO] [tML]: Mod Load Completed in 18828ms
+[06:09:54.438] [.NET TP Worker/INFO] [Terraria]: Loading World: Colorimetro, IsCloud=False, Width: 8400, Height: 2400, Evil: 0, GameMode: 2
+[06:09:54.454] [.NET TP Worker/INFO] [StatusText]: Loading world data
+[06:09:56.119] [.NET TP Worker/INFO] [StatusText]: Settling liquids
+[06:09:57.164] [Main Thread/INFO] [Terraria]: Running engine preload...
+[06:09:57.165] [Main Thread/INFO] [Terraria]: Listening on port 7777
+[06:09:57.167] [Main Thread/INFO] [StatusText]: Starting server...
+[06:09:57.233] [Main Thread/INFO] [StatusText]: Server started
+[06:09:57.247] [.NET TP Worker/DEBUG] [tML]: SSDP search line separator: CRLF
+[06:10:04.371] [TCP Listen Thread/INFO] [Terraria]: 127.0.0.1:57912 is connecting...
+[06:10:06.303] [Main Thread/DEBUG] [tML]: Sending Server Config MagicStorage:MagicStorageServerConfig {}
+[06:10:06.303] [Main Thread/DEBUG] [tML]: Sending Server Config OreExcavator:OreExcavatorConfig_Server {"manaConsumption":0.0,"oreMultiplier":1.0}
+[06:10:40.202] [Main Thread/INFO] [Terraria]: xXoripan has joined.
+[06:10:53.219] [Main Thread/INFO] [tML]: tModLoader RAM usage has increased: 1.6 GB
+[06:20:07.122] [.NET TP Worker/INFO] [StatusText]: Saving world data
+[06:20:07.404] [.NET TP Worker/INFO] [StatusText]: Validating world save
+[06:20:07.487] [.NET TP Worker/INFO] [StatusText]: Backing up world file
+[06:20:07.540] [.NET TP Worker/INFO] [StatusText]: Saving modded world data
+[06:28:13.736] [Server Loop Thread/INFO] [Network]: [0][127.0.0.1:57912 (xXoripan)] Terminating: Connection lost
+[06:28:13.736] [Server Loop Thread/INFO] [Terraria]: xXoripan has left.
+[06:28:13.737] [Server Loop Thread/INFO] [Network]: [0][127.0.0.1:57912 (Anonymous)] Closing TcpSocket
+[06:29:43.193] [TCP Listen Thread/INFO] [Terraria]: 127.0.0.1:42350 is connecting...
+[06:29:43.219] [Main Thread/DEBUG] [tML]: Sending Server Config MagicStorage:MagicStorageServerConfig {}
+[06:29:43.219] [Main Thread/DEBUG] [tML]: Sending Server Config OreExcavator:OreExcavatorConfig_Server {"manaConsumption":0.0,"oreMultiplier":1.0}
+[06:29:44.699] [Main Thread/INFO] [Terraria]: xXoripan has joined.
+[06:31:36.738] [.NET TP Worker/INFO] [StatusText]: Saving world data
+[06:31:36.993] [.NET TP Worker/INFO] [StatusText]: Validating world save
+[06:31:37.064] [.NET TP Worker/INFO] [StatusText]: Backing up world file
+[06:31:37.124] [.NET TP Worker/INFO] [StatusText]: Saving modded world data
+[06:41:36.690] [.NET TP Worker/INFO] [StatusText]: Saving world data
+[06:41:36.935] [.NET TP Worker/INFO] [StatusText]: Validating world save
+[06:41:37.005] [.NET TP Worker/INFO] [StatusText]: Backing up world file
+[06:41:37.062] [.NET TP Worker/INFO] [StatusText]: Saving modded world data
+[06:51:08.084] [Main Thread/WARN] [tML]: Silently Caught Exception: 
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Terraria.Main.get_RenderTargetsRequired() in tModLoader\Terraria\Main.cs:line 2570
+   at Terraria.Lighting.get_UpdateEveryFrame() in tModLoader\Terraria\Lighting.cs:line 70
+   at CalamityMod.Items.Accessories.WulfrumBatteryGlobalProjectile.AI(Projectile projectile) in CalamityMod\Items\Accessories\WulfrumBattery.cs:line 71
+   at Terraria.ModLoader.ProjectileLoader.AI(Projectile projectile) in tModLoader\Terraria\ModLoader\ProjectileLoader.cs:line 182
+   at Terraria.ModLoader.ProjectileLoader.ProjectileAI(Projectile projectile) in tModLoader\Terraria\ModLoader\ProjectileLoader.cs:line 154
+   at Terraria.Projectile.Update(Int32 i) in tModLoader\Terraria\Projectile.cs:line 13075
+   at DMD<DMD<>?61779932::Terraria.Main::DoUpdateInWorld>(Main this, Stopwatch sw)
+   at SyncProxy<System.Void Terraria.Main:DoUpdateInWorld(System.Diagnostics.Stopwatch)>(Main , Stopwatch )
+   at Terraria.Main.DoUpdate(GameTime& gameTime) in tModLoader\Terraria\Main.cs:line 14784
+   at Terraria.Main.Update(GameTime gameTime) in tModLoader\Terraria\Main.cs:line 14321
+   at Terraria.Main.DedServ_PostModLoad(Boolean& reloadMods) in tModLoader\Terraria\Main.cs:line 5214
+   at Terraria.Main.DedServ() in tModLoader\Terraria\Main.cs:line 4730
+   at Terraria.Program.RunGame() in tModLoader\Terraria\Program.cs:line 264
+   at Terraria.Program.LaunchGame_(Boolean isServer) in tModLoader\Terraria\Program.cs:line 240
+   at Terraria.Program.LaunchGame(String[] args, Boolean monoArgs) in tModLoader\Terraria\Program.cs:line 213
+   at Terraria.MonoLaunch.Main_End(String[] args) in tModLoader\Terraria\MonoLaunch.cs:line 79
+   at Terraria.MonoLaunch.<>c__DisplayClass1_0.<Main>b__1() in tModLoader\Terraria\MonoLaunch.cs:line 65
+   at Terraria.MonoLaunch.Main(String[] args) in tModLoader\Terraria\MonoLaunch.cs:line 72
+
+[06:51:36.674] [.NET TP Worker/INFO] [StatusText]: Saving world data
+[06:51:36.943] [.NET TP Worker/INFO] [StatusText]: Validating world save
+[06:51:37.018] [.NET TP Worker/INFO] [StatusText]: Backing up world file
+[06:51:37.071] [.NET TP Worker/INFO] [StatusText]: Saving modded world data
+[07:01:36.694] [.NET TP Worker/INFO] [StatusText]: Saving world data
+[07:01:36.933] [.NET TP Worker/INFO] [StatusText]: Validating world save
+[07:01:37.008] [.NET TP Worker/INFO] [StatusText]: Backing up world file
+[07:01:37.061] [.NET TP Worker/INFO] [StatusText]: Saving modded world data
+[07:11:36.722] [.NET TP Worker/INFO] [StatusText]: Saving world data
+[07:11:36.962] [.NET TP Worker/INFO] [StatusText]: Validating world save
+[07:11:37.034] [.NET TP Worker/INFO] [StatusText]: Backing up world file
+[07:11:37.089] [.NET TP Worker/INFO] [StatusText]: Saving modded world data
+[07:21:36.735] [.NET TP Worker/INFO] [StatusText]: Saving world data
+[07:21:36.992] [.NET TP Worker/INFO] [StatusText]: Validating world save
+[07:21:37.064] [.NET TP Worker/INFO] [StatusText]: Backing up world file
+[07:21:37.117] [.NET TP Worker/INFO] [StatusText]: Saving modded world data
+[07:29:04.123] [Main Thread/WARN] [tML]: Silently Caught Exception: 
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at CalamityMod.Cooldowns.CooldownInstance..ctor(BinaryReader reader) in CalamityMod\Cooldowns\CooldownInstance.cs:line 76
+   at CalamityMod.CalPlayer.CalamityPlayer.HandleCooldownAddition(BinaryReader reader) in CalamityMod\CalPlayer\CalamityPlayerNetcode.cs:line 141
+   at CalamityMod.CalamityNetcode.HandlePacket(Mod mod, BinaryReader reader, Int32 whoAmI) in CalamityMod\CalamityNetcode.cs:line 26
+   at Terraria.ModLoader.ModNet.HandleModPacket(BinaryReader reader, Int32 whoAmI, Int32 length) in tModLoader\Terraria\ModLoader\ModNet.cs:line 622
+   at Terraria.MessageBuffer.GetData(Int32 start, Int32 length, Int32& messageType) in tModLoader\Terraria\MessageBuffer.cs:line 3882
+   at DMD<DMD<>?54106133::Terraria.NetMessage::CheckBytes>(Int32 bufferIndex)
+   at SyncProxy<System.Void Terraria.NetMessage:CheckBytes(System.Int32)>(Int32 )
+   at DMD<DMD<>?35565533::Terraria.Netplay::UpdateServerInMainThread>()
+   at SyncProxy<System.Void Terraria.Netplay:UpdateServerInMainThread()>()
+   at Terraria.Main.DoUpdate(GameTime& gameTime) in tModLoader\Terraria\Main.cs:line 14422
+   at Terraria.Main.Update(GameTime gameTime) in tModLoader\Terraria\Main.cs:line 14321
+   at Terraria.Main.DedServ_PostModLoad(Boolean& reloadMods) in tModLoader\Terraria\Main.cs:line 5214
+   at Terraria.Main.DedServ() in tModLoader\Terraria\Main.cs:line 4730
+   at Terraria.Program.RunGame() in tModLoader\Terraria\Program.cs:line 264
+   at Terraria.Program.LaunchGame_(Boolean isServer) in tModLoader\Terraria\Program.cs:line 240
+   at Terraria.Program.LaunchGame(String[] args, Boolean monoArgs) in tModLoader\Terraria\Program.cs:line 213
+   at Terraria.MonoLaunch.Main_End(String[] args) in tModLoader\Terraria\MonoLaunch.cs:line 79
+   at Terraria.MonoLaunch.<>c__DisplayClass1_0.<Main>b__1() in tModLoader\Terraria\MonoLaunch.cs:line 65
+   at Terraria.MonoLaunch.Main(String[] args) in tModLoader\Terraria\MonoLaunch.cs:line 72
+
+[07:30:04.106] [Main Thread/WARN] [tML]: Silently Caught Exception: 
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at CalamityMod.CalPlayer.CalamityPlayer.HandleCooldownRemoval(BinaryReader reader) in CalamityMod\CalPlayer\CalamityPlayerNetcode.cs:line 154
+   at CalamityMod.CalamityNetcode.HandlePacket(Mod mod, BinaryReader reader, Int32 whoAmI) in CalamityMod\CalamityNetcode.cs:line 26
+   at Terraria.ModLoader.ModNet.HandleModPacket(BinaryReader reader, Int32 whoAmI, Int32 length) in tModLoader\Terraria\ModLoader\ModNet.cs:line 622
+   at Terraria.MessageBuffer.GetData(Int32 start, Int32 length, Int32& messageType) in tModLoader\Terraria\MessageBuffer.cs:line 3882
+   at DMD<DMD<>?54106133::Terraria.NetMessage::CheckBytes>(Int32 bufferIndex)
+   at SyncProxy<System.Void Terraria.NetMessage:CheckBytes(System.Int32)>(Int32 )
+   at DMD<DMD<>?35565533::Terraria.Netplay::UpdateServerInMainThread>()
+   at SyncProxy<System.Void Terraria.Netplay:UpdateServerInMainThread()>()
+   at Terraria.Main.DoUpdate(GameTime& gameTime) in tModLoader\Terraria\Main.cs:line 14422
+   at Terraria.Main.Update(GameTime gameTime) in tModLoader\Terraria\Main.cs:line 14321
+   at Terraria.Main.DedServ_PostModLoad(Boolean& reloadMods) in tModLoader\Terraria\Main.cs:line 5214
+   at Terraria.Main.DedServ() in tModLoader\Terraria\Main.cs:line 4730
+   at Terraria.Program.RunGame() in tModLoader\Terraria\Program.cs:line 264
+   at Terraria.Program.LaunchGame_(Boolean isServer) in tModLoader\Terraria\Program.cs:line 240
+   at Terraria.Program.LaunchGame(String[] args, Boolean monoArgs) in tModLoader\Terraria\Program.cs:line 213
+   at Terraria.MonoLaunch.Main_End(String[] args) in tModLoader\Terraria\MonoLaunch.cs:line 79
+   at Terraria.MonoLaunch.<>c__DisplayClass1_0.<Main>b__1() in tModLoader\Terraria\MonoLaunch.cs:line 65
+   at Terraria.MonoLaunch.Main(String[] args) in tModLoader\Terraria\MonoLaunch.cs:line 72
+
+[07:31:36.805] [.NET TP Worker/INFO] [StatusText]: Saving world data
+[07:31:37.048] [.NET TP Worker/INFO] [StatusText]: Validating world save
+[07:31:37.138] [.NET TP Worker/INFO] [StatusText]: Backing up world file
+[07:31:37.196] [.NET TP Worker/INFO] [StatusText]: Saving modded world data
+[07:32:29.739] [Main Thread/WARN] [tML]: Silently Caught Exception: 
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at CalamityMod.CalamityNetcode.HandlePacket(Mod mod, BinaryReader reader, Int32 whoAmI) in CalamityMod\CalamityNetcode.cs:line 26
+   at Terraria.ModLoader.ModNet.HandleModPacket(BinaryReader reader, Int32 whoAmI, Int32 length) in tModLoader\Terraria\ModLoader\ModNet.cs:line 622
+   at Terraria.MessageBuffer.GetData(Int32 start, Int32 length, Int32& messageType) in tModLoader\Terraria\MessageBuffer.cs:line 3882
+   at DMD<DMD<>?54106133::Terraria.NetMessage::CheckBytes>(Int32 bufferIndex)
+   at SyncProxy<System.Void Terraria.NetMessage:CheckBytes(System.Int32)>(Int32 )
+   at DMD<DMD<>?35565533::Terraria.Netplay::UpdateServerInMainThread>()
+   at SyncProxy<System.Void Terraria.Netplay:UpdateServerInMainThread()>()
+   at Terraria.Main.DoUpdate(GameTime& gameTime) in tModLoader\Terraria\Main.cs:line 14422
+   at Terraria.Main.Update(GameTime gameTime) in tModLoader\Terraria\Main.cs:line 14321
+   at Terraria.Main.DedServ_PostModLoad(Boolean& reloadMods) in tModLoader\Terraria\Main.cs:line 5214
+   at Terraria.Main.DedServ() in tModLoader\Terraria\Main.cs:line 4730
+   at Terraria.Program.RunGame() in tModLoader\Terraria\Program.cs:line 264
+   at Terraria.Program.LaunchGame_(Boolean isServer) in tModLoader\Terraria\Program.cs:line 240
+   at Terraria.Program.LaunchGame(String[] args, Boolean monoArgs) in tModLoader\Terraria\Program.cs:line 213
+   at Terraria.MonoLaunch.Main_End(String[] args) in tModLoader\Terraria\MonoLaunch.cs:line 79
+   at Terraria.MonoLaunch.<>c__DisplayClass1_0.<Main>b__1() in tModLoader\Terraria\MonoLaunch.cs:line 65
+   at Terraria.MonoLaunch.Main(String[] args) in tModLoader\Terraria\MonoLaunch.cs:line 72
+
+[07:41:36.873] [.NET TP Worker/INFO] [StatusText]: Saving world data
+[07:41:37.109] [.NET TP Worker/INFO] [StatusText]: Validating world save
+[07:41:37.178] [.NET TP Worker/INFO] [StatusText]: Backing up world file
+[07:41:37.227] [.NET TP Worker/INFO] [StatusText]: Saving modded world data
+[07:51:36.842] [.NET TP Worker/INFO] [StatusText]: Saving world data
+[07:51:37.086] [.NET TP Worker/INFO] [StatusText]: Validating world save
+[07:51:37.156] [.NET TP Worker/INFO] [StatusText]: Backing up world file
+[07:51:37.208] [.NET TP Worker/INFO] [StatusText]: Saving modded world data
+[08:01:36.873] [.NET TP Worker/INFO] [StatusText]: Saving world data
+[08:01:37.114] [.NET TP Worker/INFO] [StatusText]: Validating world save
+[08:01:37.185] [.NET TP Worker/INFO] [StatusText]: Backing up world file
+[08:01:37.240] [.NET TP Worker/INFO] [StatusText]: Saving modded world data
+[08:01:54.041] [Server Loop Thread/INFO] [Network]: [0][127.0.0.1:42350 (xXoripan)] Terminating: Connection lost
+[08:01:54.042] [Server Loop Thread/INFO] [Terraria]: xXoripan has left.
+[08:01:54.042] [Server Loop Thread/INFO] [Network]: [0][127.0.0.1:42350 (Anonymous)] Closing TcpSocket
+[08:02:08.308] [Main Thread/INFO] [StatusText]: Saving world data
+[08:02:08.537] [Main Thread/INFO] [StatusText]: Validating world save
+[08:02:08.611] [Main Thread/INFO] [StatusText]: Backing up world file
+[08:02:08.659] [Main Thread/INFO] [StatusText]: Saving modded world data
